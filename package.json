@@ -1,0 +1,31 @@
+{
+  "name": "email-verification-protocol",
+  "version": "0.1.0",
+  "description": "Reference implementation of a reverse email verification flow for agents.",
+  "type": "module",
+  "license": "MIT",
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ryx2/email-verification-protocol.git"
+  },
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "check": "bun test && tsc --noEmit"
+  },
+  "keywords": [
+    "email",
+    "verification",
+    "agents",
+    "dkim",
+    "dmarc",
+    "spf",
+    "authentication-results"
+  ],
+  "devDependencies": {
+    "@types/bun": "^1.3.14",
+    "typescript": "^5.9.2"
+  }
+}
+
